@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClassMate | Create Account</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/register.css">
+</head>
+<body>
+<div id="page"><main id="main-content"><section id="registration-section">
+<header id="registration-heading"><p id="registration-label"><a href="index.html">&larr; CLASSMATE HOME</a></p><h1 id="registration-title">Create Account</h1><p id="registration-description">Create your ClassMate student account.</p></header>
+<div class="alert alert-info alert-dismissible fade show small" role="alert">Demo: accounts are saved only in this browser.<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button></div><p id="auth-message" class="auth-message" role="alert"></p><form id="registration-form" action="#" method="post"><div id="personal-information"><div id="first-name-group" class="form-group"><label for="first-name">First Name</label><input type="text" id="first-name" name="first-name" placeholder="Enter your first name" autocomplete="given-name" required></div><div id="last-name-group" class="form-group"><label for="last-name">Last Name</label><input type="text" id="last-name" name="last-name" placeholder="Enter your last name" autocomplete="family-name" required></div></div><div id="age-group" class="form-group"><label for="age">Age</label><input type="number" id="age" name="age" placeholder="Enter your age" min="18" max="65" required></div><div id="school-group" class="form-group"><label for="school">University / School</label><input type="text" id="school" name="school" placeholder="Enter your university or school" autocomplete="organization" required></div><div id="email-group" class="form-group"><label for="email">Email Address</label><input type="email" id="email" name="email" placeholder="Enter your email address" autocomplete="email" required><p id="email-description">Used for account verification.</p></div><div id="username-group" class="form-group"><label for="username">Username</label><input type="text" id="username" name="username" placeholder="Create a username" autocomplete="username" required></div><div id="password-group" class="form-group"><label for="password">Password</label><input type="password" id="password" name="password" placeholder="Create a password" autocomplete="new-password" required></div><div id="confirm-password-group" class="form-group"><label for="confirm-password">Confirm Password</label><input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password" autocomplete="new-password" required></div><div id="terms-conditions-group"><input type="checkbox" id="terms-conditions" name="terms-conditions" required><label for="terms-conditions">I agree to the <a id="terms-link" href="#" data-bs-toggle="modal" data-bs-target="#termsModal">Terms and Conditions</a></label></div>
+<div id="registration-actions"><button id="register-button" type="submit"><span>Create Account</span><span id="button-arrow" aria-hidden="true">→</span></button></div>
+</form><div id="login-link-section"><p>Already have an account? <a id="login-link" href="login.html">Sign In</a></p></div>
+</section></main></div>
+<div class="modal fade" id="termsModal" tabindex="-1" aria-labelledby="termsModalTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+<div class="modal-header"><h2 class="modal-title fs-5" id="termsModalTitle">Terms and Conditions</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+<div class="modal-body">ClassMate is a class project prototype. The full terms have not been written yet.</div></div></div></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/auth.js"></script>
+</body>
+</html>

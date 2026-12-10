@@ -38,7 +38,6 @@
         try {
             localStorage.setItem(STORAGE_KEY, JSON.stringify(events));
         } catch (error) {
-            // Storage is blocked: events last only until the page is closed.
         }
     }
 
